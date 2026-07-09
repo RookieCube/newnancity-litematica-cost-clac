@@ -1,0 +1,3701 @@
+[
+  {
+    "name": "Oak Log",
+    "price": 1.5,
+    "box_price": 2627.0,
+    "emerald": 6
+  },
+  {
+    "name": "Oak Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Oak Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Oak Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Oak Pressure Plate",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Grass Block",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Tube Coral Block",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Red Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Red Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "White Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "White Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Candle",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Luck Potion",
+    "price": 64.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Oak Wood",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 6
+  },
+  {
+    "name": "Birch Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Birch Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Birch Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Birch Pressure Plate",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Dirt",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Brain Coral Block",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Brown Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Brown Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "White Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Light Gray Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Light Gray Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "White Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Phantom Membrane",
+    "price": 20.1,
+    "box_price": 34577.28
+  },
+  {
+    "name": "Stripped Oak Log",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 6
+  },
+  {
+    "name": "Spruce Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Spruce Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Spruce Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Spruce Pressure Plate",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Coarse Dirt",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Bubble Coral Block",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Yellow Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Yellow Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Light Gray Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Gray Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Gray Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Light Gray Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Scute",
+    "price": 1.0
+  },
+  {
+    "name": "Stripped Oak Wood",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 6
+  },
+  {
+    "name": "Dark Oak Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Dark Oak Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Dark Oak Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Dark Oak Pressure Plate",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Podzol",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Fire Coral Block",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Orange Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Orange Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Gray Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Black Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Black Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Gray Candle",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Ghast Tear",
+    "price": 20.0,
+    "box_price": 34595.0
+  },
+  {
+    "name": "Birch Log",
+    "price": 1.5,
+    "box_price": 2627.0,
+    "emerald": 6
+  },
+  {
+    "name": "Jungle Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Jungle Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Jungle Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Jungle Pressure Plate",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Rooted Dirt",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Horn Coral Block",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "White Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "White Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Black Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Brown Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Brown Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Black Candle",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Blaze Powder",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Birch Wood",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 6
+  },
+  {
+    "name": "Acacia Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Acacia Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Acacia Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Acacia Pressure Plate",
+    "price": 0.8,
+    "box_price": 2799.8
+  },
+  {
+    "name": "Mycelium",
+    "price": 6.0
+  },
+  {
+    "name": "Dead Tube Coral Block",
+    "price": 5.0
+  },
+  {
+    "name": "Light Gray Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Light Gray Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Brown Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Red Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Red Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Brown Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Golden Carrot",
+    "price": 1.0
+  },
+  {
+    "name": "Stripped Birch Log",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 6
+  },
+  {
+    "name": "Cherry Sign",
+    "price": 1.0,
+    "box_price": 467.0
+  },
+  {
+    "name": "Cherry Trapdoor",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Cherry Slab",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Cherry Pressure Plate",
+    "price": 1.6,
+    "box_price": 2799.8
+  },
+  {
+    "name": "Mud",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Dead Brain Coral Block",
+    "price": 5.0
+  },
+  {
+    "name": "Black Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Black Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Red Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Orange Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Orange Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Red Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Glass Bottle",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Stripped Birch Wood",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 6
+  },
+  {
+    "name": "Mangrove Sign",
+    "price": 1.0,
+    "box_price": 467.0
+  },
+  {
+    "name": "Mangrove Trapdoor",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Mangrove Slab",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Mangrove Pressure Plate",
+    "price": 1.6,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Gravel",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Dead Bubble Coral Block",
+    "price": 5.0
+  },
+  {
+    "name": "Gray Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Gray Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Orange Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Yellow Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Yellow Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Orange Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Nether Wart",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Spruce Log",
+    "price": 1.5,
+    "box_price": 2627.0,
+    "emerald": 6
+  },
+  {
+    "name": "Warped Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Warped Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Warped Hyphae Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Warped Pressure Plate",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Sand",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Dead Fire Coral Block",
+    "price": 5.0
+  },
+  {
+    "name": "Green Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Green Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Yellow Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Lime Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Lime Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Yellow Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Glowstone Dust",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Spruce Wood",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 6
+  },
+  {
+    "name": "Crimson Sign",
+    "price": 0.5,
+    "box_price": 251.0
+  },
+  {
+    "name": "Crimson Trapdoor",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Crimson Hyphae Slab",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Crimson Pressure Plate",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Red Sand",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Dead Horn Coral Block",
+    "price": 5.0
+  },
+  {
+    "name": "Lime Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Lime Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Lime Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Green Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Green Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Lime Candle",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Redstone",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Stripped Spruce Log",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 6
+  },
+  {
+    "name": "Mangrove Roots",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Blue Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Blue Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Green Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Cyan Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Cyan Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Green Candle",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Fermented Spider Eye",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Dark Oak Log",
+    "price": 1.5,
+    "box_price": 2627.0,
+    "emerald": 6
+  },
+  {
+    "name": "Oak Hanging Sign",
+    "price": 4.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Oak Fence",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Oak Stairs",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Block of Bamboo",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Mushroom Stem",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Red Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Light Blue Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Light Blue Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Light Blue Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Blue Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Blue Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Light Blue Candle",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Dragon's Breath",
+    "price": 20.0,
+    "box_price": 34595.0
+  },
+  {
+    "name": "Dark Oak Wood",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 6
+  },
+  {
+    "name": "Birch Hanging Sign",
+    "price": 4.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Birch Fence",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Birch Stairs",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Block of Stripped Bamboo",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Red Mushroom Block",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Brown Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Magenta Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Magenta Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Blue Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Purple Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Purple Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Blue Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Magma Cream",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Stripped Dark Oak Log",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 6
+  },
+  {
+    "name": "Spruce Hanging Sign",
+    "price": 4.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Spruce Fence",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Spruce Stairs",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Bamboo Sign",
+    "price": 2.0,
+    "box_price": 899.0
+  },
+  {
+    "name": "Brown Mushroom Block",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Yellow Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Pink Terracotta",
+    "price": 0.8,
+    "box_price": 1417.4,
+    "emerald": 3
+  },
+  {
+    "name": "Pink Concrete Powder",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 4
+  },
+  {
+    "name": "Purple Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Magenta Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Magenta Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Purple Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Pufferfish",
+    "price": 5.0
+  },
+  {
+    "name": "Stripped Dark Oak Wood",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 6
+  },
+  {
+    "name": "Dark Oak Hanging Sign",
+    "price": 4.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Dark Oak Fence",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Dark Oak Stairs",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Bamboo Hanging Sign",
+    "price": 6.0,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Bone Block",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Orange Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Terracotta",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 3
+  },
+  {
+    "name": "Magenta Stained Glass Pane",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Pink Wool",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Pink Banner",
+    "price": 3.0,
+    "box_price": 1331.0
+  },
+  {
+    "name": "Magenta Candle",
+    "price": 2.0
+  },
+  {
+    "name": "Spider Eye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Stripped Jungle Wood",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 6
+  },
+  {
+    "name": "Mangrove Hanging Sign",
+    "price": 6.0,
+    "box_price": 2651.0
+  },
+  {
+    "name": "Mangrove Fence",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Mangrove Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Bamboo Fence Gate",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Hay Bale",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Gray Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Red Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "White Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "White Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Light Gray Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Shulker Box",
+    "price": 33.0
+  },
+  {
+    "name": "White Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Acacia Wood",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 6
+  },
+  {
+    "name": "Crimson Hanging Sign",
+    "price": 4.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Crimson Fence",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Crimson Hyphae Stairs",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Bamboo Stairs",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Honey Block",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Lime Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Yellow Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Gray Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Gray Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Black Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Light Gray Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Gray Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Oak Button",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Stripped Acacia Log",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 6
+  },
+  {
+    "name": "Bamboo Planks",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Honeycomb Block",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Blue Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Orange Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Black Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Black Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Brown Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Gray Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Black Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Birch Button",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Cherry Log",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 3
+  },
+  {
+    "name": "Oak Door",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Oak Fence Gate",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Oak Planks",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Bamboo Mosaic Slab",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Snow",
+    "price": 0.25,
+    "box_price": 467.0
+  },
+  {
+    "name": "Cyan Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Light Gray Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Red Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Red Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Orange Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Brown Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Red Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Dark Oak Button",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Cherry Wood",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 3
+  },
+  {
+    "name": "Birch Door",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Birch Fence Gate",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Birch Planks",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Bamboo Mosaic Stairs",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Moss Carpet",
+    "price": 0.25,
+    "box_price": 467.0
+  },
+  {
+    "name": "Light Blue Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Black Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Orange Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Orange Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Yellow Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Red Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Orange Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Jungle Button",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Stripped Cherry Log",
+    "price": 4.5,
+    "box_price": 7811.0,
+    "emerald": 3
+  },
+  {
+    "name": "Spruce Door",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Spruce Fence Gate",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Spruce Planks",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Bamboo Mosaic",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Snow Block",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Magenta Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Gray Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Yellow Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Yellow Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Lime Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Orange Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Yellow Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Acacia Button",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Stripped Cherry Wood",
+    "price": 6.0,
+    "box_price": 10403.0,
+    "emerald": 3
+  },
+  {
+    "name": "Dark Oak Door",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Dark Oak Fence Gate",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Dark Oak Planks",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Bamboo Button",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Moss Block",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Pink Glazed Terracotta",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Green Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Lime Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Lime Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Green Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Yellow Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Lime Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Cherry Button",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Mangrove Log",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 3
+  },
+  {
+    "name": "Jungle Door",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Jungle Fence Gate",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Jungle Planks",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Ice",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Lime Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Green Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Green Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Cyan Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Lime Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Green Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Mangrove Button",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Stripped Mangrove Log",
+    "price": 4.5,
+    "box_price": 7811.0,
+    "emerald": 3
+  },
+  {
+    "name": "Cherry Door",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Cherry Fence Gate",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Cherry Planks",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Oak Wood Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Packed Ice",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 4
+  },
+  {
+    "name": "Book",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Purple Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Light Blue Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Light Blue Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Blue Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Cyan Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Light Blue Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Crimson Button",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Stripped Mangrove Wood",
+    "price": 6.0,
+    "box_price": 10403.0,
+    "emerald": 3
+  },
+  {
+    "name": "Mangrove Door",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Mangrove Fence Gate",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Mangrove Planks",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Birch Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Blue Ice",
+    "price": 4.5,
+    "box_price": 7811.0
+  },
+  {
+    "name": "Book and Quill",
+    "price": 5.0,
+    "box_price": 170.0
+  },
+  {
+    "name": "Cyan Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Blue Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Blue Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Purple Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Light Blue Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Blue Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Warped Stem",
+    "price": 1.5,
+    "box_price": 2627.0,
+    "emerald": 6
+  },
+  {
+    "name": "Warped Door",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Warped Fence Gate",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Warped Planks",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Spruce Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Sponge",
+    "price": 26.8
+  },
+  {
+    "name": "Light Blue Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Purple Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Purple Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Magenta Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Blue Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Purple Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Warped Hyphae",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 6
+  },
+  {
+    "name": "Crimson Door",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Crimson Fence Gate",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Crimson Planks",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Dark Oak Wood Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Infested Stone Bricks",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Magenta Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Magenta Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Magenta Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Pink Carpet",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Magenta Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Magenta Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Stripped Warped Stem",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 6
+  },
+  {
+    "name": "Jungle Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Tuff",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Pink Concrete",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 2
+  },
+  {
+    "name": "Pink Stained Glass",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 8
+  },
+  {
+    "name": "Pink Dye",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Pink Shulker Box",
+    "price": 33.8
+  },
+  {
+    "name": "Pink Bed",
+    "price": 3.0,
+    "box_price": 116.0
+  },
+  {
+    "name": "Stripped Warped Hyphae",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 6
+  },
+  {
+    "name": "Acacia Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Dripstone Block",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Crimson Stem",
+    "price": 1.5,
+    "box_price": 2627.0,
+    "emerald": 6
+  },
+  {
+    "name": "Flowering Azalea Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Calcite",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 2
+  },
+  {
+    "name": "Crimson Hyphae",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 6
+  },
+  {
+    "name": "Azalea Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Block of Amethyst",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Stripped Crimson Stem",
+    "price": 3.0,
+    "box_price": 5219.0,
+    "emerald": 6
+  },
+  {
+    "name": "Cherry Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Stripped Crimson Hyphae",
+    "price": 4.0,
+    "box_price": 6947.0,
+    "emerald": 6
+  },
+  {
+    "name": "Mangrove Leaves",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Warped Wart Block",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Nether Wart Block",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Granite",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 2
+  },
+  {
+    "name": "Mossy Cobblestone",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Blackstone",
+    "price": 2.0,
+    "box_price": 3491.0,
+    "emerald": 2
+  },
+  {
+    "name": "Cobbled Deepslate",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 12
+  },
+  {
+    "name": "Block of Copper",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Pointed Dripstone",
+    "price": 0.25,
+    "box_price": 467.0
+  },
+  {
+    "name": "Oak Boat",
+    "price": 2.0
+  },
+  {
+    "name": "Goat Horn (Sing)",
+    "price": 99.0,
+    "box_price": 2708.0
+  },
+  {
+    "name": "Small Amethyst Bud",
+    "price": 3.0
+  },
+  {
+    "name": "Amethyst Shard",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Arrow of Swiftness I (1min)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Stal)",
+    "price": 50.0
+  },
+  {
+    "name": "Netherite Scrap",
+    "price": 283.0
+  },
+  {
+    "name": "Skeleton Skull",
+    "price": 50.0
+  },
+  {
+    "name": "Diorite",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 2
+  },
+  {
+    "name": "Mossy Cobblestone Slab",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Blackstone Slab",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Cobbled Deepslate Slab",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Cut Copper",
+    "price": 2.0
+  },
+  {
+    "name": "Pitcher Plant",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Birch Boat",
+    "price": 2.0
+  },
+  {
+    "name": "Goat Horn (Ponder)",
+    "price": 99.0
+  },
+  {
+    "name": "Medium Amethyst Bud",
+    "price": 5.0
+  },
+  {
+    "name": "Quartz",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Arrow of Swiftness II (11s)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Mellohi)",
+    "price": 25.0
+  },
+  {
+    "name": "Ancient Debris",
+    "price": 283.0,
+    "box_price": 283.0
+  },
+  {
+    "name": "Zombie Head",
+    "price": 100.0
+  },
+  {
+    "name": "Andesite",
+    "price": 0.5,
+    "box_price": 899.0,
+    "emerald": 2
+  },
+  {
+    "name": "Mossy Cobblestone Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Blackstone Stairs",
+    "price": 2.2,
+    "box_price": 3836.6
+  },
+  {
+    "name": "Cobbled Deepslate Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Cut Copper Stairs",
+    "price": 1.2
+  },
+  {
+    "name": "Torchflower",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Spruce Boat",
+    "price": 2.0
+  },
+  {
+    "name": "Goat Horn (Seek)",
+    "price": 99.0
+  },
+  {
+    "name": "Large Amethyst Bud",
+    "price": 7.0
+  },
+  {
+    "name": "Iron Ingot",
+    "price": 0.5,
+    "box_price": 1.0
+  },
+  {
+    "name": "Arrow of Strength I (1min)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Mall)",
+    "price": 25.0
+  },
+  {
+    "name": "Emerald Ore",
+    "price": 108.6,
+    "box_price": 108.6
+  },
+  {
+    "name": "Creeper Head",
+    "price": 150.0
+  },
+  {
+    "name": "Granite Stairs",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Mossy Cobblestone Wall",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Blackstone Wall",
+    "price": 2.2,
+    "box_price": 3836.6
+  },
+  {
+    "name": "Cobbled Deepslate Wall",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Cut Copper Slab",
+    "price": 2.2
+  },
+  {
+    "name": "Chorus Flower",
+    "price": 0.5
+  },
+  {
+    "name": "Oak Boat with Chest",
+    "price": 6.0
+  },
+  {
+    "name": "Goat Horn (Feel)",
+    "price": 99.0,
+    "box_price": 2708.0
+  },
+  {
+    "name": "Amethyst Cluster",
+    "price": 9.0
+  },
+  {
+    "name": "Copper Ingot",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Arrow of Strength II (11s)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Far)",
+    "price": 25.0
+  },
+  {
+    "name": "Deepslate Emerald Ore",
+    "price": 5000.0,
+    "box_price": 5000.0
+  },
+  {
+    "name": "Diorite Stairs",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Mossy Stone Bricks",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Polished Blackstone Bricks",
+    "price": 2.2
+  },
+  {
+    "name": "Polished Deepslate",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Waxed Block of Copper",
+    "price": 4.2
+  },
+  {
+    "name": "Wither Rose",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Birch Boat with Chest",
+    "price": 6.0
+  },
+  {
+    "name": "Goat Horn (Admire)",
+    "price": 999.0
+  },
+  {
+    "name": "Gold Ingot",
+    "price": 3.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Arrow of Leaping I (1min)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Chirp)",
+    "price": 25.0
+  },
+  {
+    "name": "Diamond Ore",
+    "price": 351.0,
+    "box_price": 351.0
+  },
+  {
+    "name": "Granite Slab",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Mossy Stone Brick Stairs",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Polished Blackstone Brick Stairs",
+    "price": 2.2
+  },
+  {
+    "name": "Polished Deepslate Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Waxed Cut Copper Slab",
+    "price": 1.4
+  },
+  {
+    "name": "Sunflower",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Dark Oak Boat",
+    "price": 3.0
+  },
+  {
+    "name": "Goat Horn (Yearn)",
+    "price": 999.0
+  },
+  {
+    "name": "Lodestone",
+    "price": 1400.0
+  },
+  {
+    "name": "Lapis Lazuli",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Arrow of Water Breathing (1min)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Cat)",
+    "price": 25.0
+  },
+  {
+    "name": "Lapis Lazuli Ore",
+    "price": 33.5,
+    "box_price": 33.5
+  },
+  {
+    "name": "Diorite Slab",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Mossy Stone Brick Wall",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Polished Blackstone Brick Wall",
+    "price": 2.2
+  },
+  {
+    "name": "Polished Deepslate Wall",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Waxed Cut Copper Stairs",
+    "price": 2.4
+  },
+  {
+    "name": "Rose Bush",
+    "price": 2.0
+  },
+  {
+    "name": "Acacia Boat",
+    "price": 3.0,
+    "box_price": 89.0
+  },
+  {
+    "name": "Goat Horn (Dream)",
+    "price": 999.0
+  },
+  {
+    "name": "Respawn Anchor",
+    "price": 50.0
+  },
+  {
+    "name": "Emerald",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Arrow of Fire Resistance (1min)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (13)",
+    "price": 25.0
+  },
+  {
+    "name": "Deepslate Lapis Lazuli Ore",
+    "price": 22.3,
+    "box_price": 22.3
+  },
+  {
+    "name": "Andesite Slab",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Bricks",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Polished Blackstone",
+    "price": 2.2
+  },
+  {
+    "name": "Deepslate",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Lightning Rod",
+    "price": 1.5,
+    "box_price": 2647.0
+  },
+  {
+    "name": "Lilac",
+    "price": 2.0
+  },
+  {
+    "name": "Jungle Boat",
+    "price": 3.0
+  },
+  {
+    "name": "Conduit",
+    "price": 1200.0
+  },
+  {
+    "name": "Diamond",
+    "price": 55.0,
+    "box_price": 95075.0
+  },
+  {
+    "name": "Arrow of Invisibility (1min)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Strad)",
+    "price": 25.0
+  },
+  {
+    "name": "Gold Ore",
+    "price": 22.5,
+    "box_price": 22.5
+  },
+  {
+    "name": "Diorite Wall",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Brick Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Polished Blackstone Stairs",
+    "price": 2.2
+  },
+  {
+    "name": "Cracked Deepslate Bricks",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Brown Mushroom",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Acacia Boat with Chest",
+    "price": 6.0,
+    "box_price": 197.0
+  },
+  {
+    "name": "Stonecutter",
+    "price": 2.5,
+    "box_price": 4355.0
+  },
+  {
+    "name": "Water Bucket",
+    "price": 0.5,
+    "box_price": 48.5
+  },
+  {
+    "name": "Arrow of Regeneration",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Wait)",
+    "price": 25.0
+  },
+  {
+    "name": "Redstone Ore",
+    "price": 22.4,
+    "box_price": 22.4
+  },
+  {
+    "name": "Polished Granite Slab",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Chiseled Polished Blackstone",
+    "price": 2.2
+  },
+  {
+    "name": "Deepslate Bricks",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Fern",
+    "price": 0.5
+  },
+  {
+    "name": "Cherry Boat",
+    "price": 4.0,
+    "box_price": 143.0
+  },
+  {
+    "name": "Fletching Table",
+    "price": 2.0
+  },
+  {
+    "name": "Powder Snow Bucket",
+    "price": 1.0,
+    "box_price": 62.0
+  },
+  {
+    "name": "Sentry Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Arrow of Harming",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (11)",
+    "price": 25.0
+  },
+  {
+    "name": "Copper Ore",
+    "price": 3.6,
+    "box_price": 3.6
+  },
+  {
+    "name": "Polished Andesite Slab",
+    "price": 0.4,
+    "box_price": 726.2
+  },
+  {
+    "name": "Stone",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Polished Blackstone Pressure Plate",
+    "price": 4.0
+  },
+  {
+    "name": "Deepslate Brick Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Orange Tulip",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Bamboo Raft",
+    "price": 4.0
+  },
+  {
+    "name": "Grindstone",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Fishing Rod",
+    "price": 2.0
+  },
+  {
+    "name": "Vex Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Arrow of Weakness (30s)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (Relic)",
+    "price": 50.0
+  },
+  {
+    "name": "Iron Ore",
+    "price": 5.3,
+    "box_price": 2.3
+  },
+  {
+    "name": "Polished Granite Stairs",
+    "price": 1.0,
+    "box_price": 1768.0
+  },
+  {
+    "name": "Stone Slab",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Polished Blackstone Button",
+    "price": 2.0
+  },
+  {
+    "name": "Deepslate Brick Wall",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "White Tulip",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Cherry Boat with Chest",
+    "price": 8.0,
+    "box_price": 251.0
+  },
+  {
+    "name": "Loom",
+    "price": 2.5,
+    "box_price": 4355.0
+  },
+  {
+    "name": "Carrot on a Stick",
+    "price": 2.0
+  },
+  {
+    "name": "Ward Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Arrow of Slowness (30s)",
+    "price": 1.0
+  },
+  {
+    "name": "Music Disc (5)",
+    "price": 450.0
+  },
+  {
+    "name": "Deepslate Iron Ore",
+    "price": 8.8,
+    "box_price": 8.8
+  },
+  {
+    "name": "Polished Diorite Stairs",
+    "price": 1.0,
+    "box_price": 1768.0
+  },
+  {
+    "name": "Stone Stairs",
+    "price": 0.9,
+    "box_price": 1590.2
+  },
+  {
+    "name": "Deepslate Tiles",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Pink Tulip",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Mangrove Boat with Chest",
+    "price": 8.0
+  },
+  {
+    "name": "Smoker",
+    "price": 8.0,
+    "box_price": 13859.0
+  },
+  {
+    "name": "Warped Fungus on a Stick",
+    "price": 3.0
+  },
+  {
+    "name": "Silence Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Arrow of Slow Falling (30s)",
+    "price": 1.0
+  },
+  {
+    "name": "Disc Fragment",
+    "price": 50.0
+  },
+  {
+    "name": "Coal Ore",
+    "price": 3.6,
+    "box_price": 3.6
+  },
+  {
+    "name": "Polished Andesite",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Cobblestone Slab",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Crimson Nylium",
+    "price": 2.5
+  },
+  {
+    "name": "Blue Orchid",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Minecart with TNTTNT",
+    "price": 0.5,
+    "box_price": 48.5
+  },
+  {
+    "name": "Lectern",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Bundle",
+    "price": 2.0,
+    "box_price": 89.0
+  },
+  {
+    "name": "Wayfinder Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Raw Copper",
+    "price": 0.8
+  },
+  {
+    "name": "Sandstone",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Stone Bricks",
+    "price": 0.9,
+    "box_price": 1590.2
+  },
+  {
+    "name": "Crying Obsidian",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Deepslate Coal Ore",
+    "price": 92.0
+  },
+  {
+    "name": "Music Disc (Otherside)",
+    "price": 50.0,
+    "box_price": 1385.0
+  },
+  {
+    "name": "Lily of the Valley",
+    "price": 1.0
+  },
+  {
+    "name": "TNT Minecart",
+    "price": 8.5
+  },
+  {
+    "name": "Enchanting Table",
+    "price": 60.0
+  },
+  {
+    "name": "Flint And Steel",
+    "price": 2.0,
+    "box_price": 89.0
+  },
+  {
+    "name": "Raiser Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Glow Item Frame",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Sandstone Stairs",
+    "price": 2.2,
+    "box_price": 3836.6
+  },
+  {
+    "name": "Stone Brick Stairs",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Soul Sand",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Music Disc (Pigstep)",
+    "price": 50.0,
+    "box_price": 1385.0
+  },
+  {
+    "name": "Bamboo",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Rail",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Chiseled Bookshelf",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Rib Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Painting",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Plenty Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Dead Bush",
+    "price": 1.5
+  },
+  {
+    "name": "Smooth Sandstone",
+    "price": 2.5,
+    "box_price": 4355.0
+  },
+  {
+    "name": "Chiseled Stone Bricks",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Nether Brick Slab",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Deepslate Gold Ore",
+    "price": 20.0,
+    "box_price": 34595.0
+  },
+  {
+    "name": "Cactus",
+    "price": 0.25,
+    "box_price": 467.0
+  },
+  {
+    "name": "Activator Rail",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Flower Pot",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Armor Stand",
+    "price": 2.5,
+    "box_price": 111.5
+  },
+  {
+    "name": "Spire Armor Trim",
+    "price": 500.0
+  },
+  {
+    "name": "Turtle Egg",
+    "price": 10.0
+  },
+  {
+    "name": "Explorer Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Totem of Undying",
+    "price": 250.0
+  },
+  {
+    "name": "Smooth Sandstone Slab",
+    "price": 1.4,
+    "box_price": 2454.2
+  },
+  {
+    "name": "Cracked Stone Bricks",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Nether Brick Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Sugar Cane",
+    "price": 0.25,
+    "box_price": 467.0
+  },
+  {
+    "name": "Detector Rail",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Ladder",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Iron Helmet",
+    "price": 2.5
+  },
+  {
+    "name": "Netherite Upgrade Template",
+    "price": 500.0
+  },
+  {
+    "name": "Lead",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Blade Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Lily Pad",
+    "price": 2.0
+  },
+  {
+    "name": "Cut Sandstone",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Red Nether Bricks",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Deepslate Redstone Ore",
+    "price": 6.0,
+    "box_price": 10403.0
+  },
+  {
+    "name": "Torchflower Seeds",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Vines",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Block of Redstone",
+    "price": 4.5,
+    "box_price": 7811.0
+  },
+  {
+    "name": "Cobweb",
+    "price": 4.0
+  },
+  {
+    "name": "Iron Boots",
+    "price": 2.0
+  },
+  {
+    "name": "Diamond Hoe",
+    "price": 10.0
+  },
+  {
+    "name": "Firework Rocket",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Snort Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Mud Bricks",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Red Nether Brick Stairs",
+    "price": 2.2,
+    "box_price": 3836.6
+  },
+  {
+    "name": "Melon Seeds",
+    "price": 0.2
+  },
+  {
+    "name": "Chest",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Golden Chestplate",
+    "price": 24.0,
+    "box_price": 683.0
+  },
+  {
+    "name": "Diamond Axe",
+    "price": 30.0
+  },
+  {
+    "name": "Miner Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Red Sandstone",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Mud Brick Stairs",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Chiseled Nether Bricks",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Deepslate Diamond Ore",
+    "price": 105.0,
+    "box_price": 181475.0
+  },
+  {
+    "name": "Wheat Seeds",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Spore Blossom",
+    "price": 30.0
+  },
+  {
+    "name": "Crafting Table",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Golden Boots",
+    "price": 12.0,
+    "box_price": 359.0
+  },
+  {
+    "name": "Diamond Sword",
+    "price": 20.0
+  },
+  {
+    "name": "Shelter Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Trident",
+    "price": 650.0
+  },
+  {
+    "name": "Red Sandstone Slab",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Mud Brick Wall",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Cracked Nether Bricks",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Cocoa Beans",
+    "price": 0.5
+  },
+  {
+    "name": "Sweet Berries",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Slime Block",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Diamond Helmet",
+    "price": 50.0,
+    "box_price": 1385.0
+  },
+  {
+    "name": "Shield",
+    "price": 4.0
+  },
+  {
+    "name": "Brewer Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Smooth Red Sandstone Slab",
+    "price": 1.4,
+    "box_price": 2454.2
+  },
+  {
+    "name": "Torch",
+    "price": 0.25,
+    "box_price": 467.0
+  },
+  {
+    "name": "End Stone Bricks",
+    "price": 1.2,
+    "box_price": 2108.6,
+    "emerald": 2
+  },
+  {
+    "name": "Azalea",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Kelp Plant",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "TNT",
+    "price": 8.0,
+    "box_price": 13859.0
+  },
+  {
+    "name": "Mourner Pottery Sherd",
+    "price": 1200.0
+  },
+  {
+    "name": "Netherite Helmet",
+    "price": 1400.0,
+    "box_price": 37835.0
+  },
+  {
+    "name": "Heart Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Golden Horse Armor",
+    "price": 400.0,
+    "box_price": 400.0
+  },
+  {
+    "name": "Chiseled Red Sandstone",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Campfire",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "End Stone Brick Stairs",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Block of Coal",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Cherry Sapling",
+    "price": 1.3
+  },
+  {
+    "name": "Bubble Coral",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Lever",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Netherite Leggings",
+    "price": 1500.0,
+    "box_price": 40535.0
+  },
+  {
+    "name": "Ender Pearl",
+    "price": 0.2,
+    "box_price": 121.4
+  },
+  {
+    "name": "Friend Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Cut Red Sandstone",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Soul Campfire",
+    "price": 6.0,
+    "box_price": 10403.0
+  },
+  {
+    "name": "End Stone Brick Wall",
+    "price": 1.5,
+    "box_price": 2627.0
+  },
+  {
+    "name": "Block of Iron",
+    "price": 4.5,
+    "box_price": 7811.0
+  },
+  {
+    "name": "Mangrove Propagule",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Bubble Coral Fan",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Jukebox",
+    "price": 60.0
+  },
+  {
+    "name": "Sheaf Pottery Sherd",
+    "price": 1200.0
+  },
+  {
+    "name": "Netherite Boots",
+    "price": 1450.0,
+    "box_price": 39185.0
+  },
+  {
+    "name": "Eye of Ender",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Howl Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Cut Red Sandstone Slab",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Lantern",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Purpur Pillar",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Block of Gold",
+    "price": 27.0,
+    "box_price": 46691.0
+  },
+  {
+    "name": "Dark Oak Sapling",
+    "price": 1.0
+  },
+  {
+    "name": "Horn Coral",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Note Block",
+    "price": 5.0,
+    "box_price": 8675.0
+  },
+  {
+    "name": "Angler Pottery Sherd",
+    "price": 1200.0
+  },
+  {
+    "name": "Chainmail Helmet",
+    "price": 15.0
+  },
+  {
+    "name": "Snowball",
+    "price": 0.2,
+    "box_price": 121.4
+  },
+  {
+    "name": "Arms Up Pottery Sherd",
+    "price": 1000.0
+  },
+  {
+    "name": "Soul Lantern",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Purpur Block",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Block of Emerald",
+    "price": 9.0,
+    "box_price": 15587.0
+  },
+  {
+    "name": "Acacia Sapling",
+    "price": 1.3
+  },
+  {
+    "name": "Horn Coral Fan",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Calibrated Sculk Sensor",
+    "price": 7.2
+  },
+  {
+    "name": "Chainmail Chestplate",
+    "price": 24.0
+  },
+  {
+    "name": "Fire Charge",
+    "price": 1.0,
+    "box_price": 1763.0
+  },
+  {
+    "name": "Prismarine",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "End Rod",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Purpur Stairs",
+    "price": 1.2,
+    "box_price": 2108.6
+  },
+  {
+    "name": "Birch Sapling",
+    "price": 0.9
+  },
+  {
+    "name": "Tube Coral Fan",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Nether Quartz",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Chainmail Boots",
+    "price": 12.0
+  },
+  {
+    "name": "Golden Apple",
+    "price": 150.0,
+    "box_price": 259235.0
+  },
+  {
+    "name": "Prismarine Slab",
+    "price": 0.3,
+    "box_price": 553.4
+  },
+  {
+    "name": "Sea Lantern",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Block of Diamond",
+    "price": 495.0
+  },
+  {
+    "name": "Spruce Sapling",
+    "price": 0.9
+  },
+  {
+    "name": "Brain Coral",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "String",
+    "price": 0.2,
+    "box_price": 380.6
+  },
+  {
+    "name": "Prize Pottery Sherd",
+    "price": 1200.0
+  },
+  {
+    "name": "Leather Helmet",
+    "price": 2.5,
+    "box_price": 102.5
+  },
+  {
+    "name": "Prismarine Wall",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Jack o'Lantern",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Block of Quartz",
+    "price": 3.0,
+    "box_price": 5219.0
+  },
+  {
+    "name": "Fire Coral",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Redstone Repeater",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Leather Leggings",
+    "price": 3.5,
+    "box_price": 129.5
+  },
+  {
+    "name": "End Crystal",
+    "price": 80.0
+  },
+  {
+    "name": "Prismarine Brick Slab",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Ochre Froglight",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Quartz Stairs",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Iron Bars",
+    "price": 0.1,
+    "box_price": 207.8
+  },
+  {
+    "name": "Weeping Vines Plant",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Hopper",
+    "price": 6.0,
+    "box_price": 10403.0
+  },
+  {
+    "name": "Danger Pottery Sherd",
+    "price": 1200.0
+  },
+  {
+    "name": "Dark Prismarine",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Smooth Quartz Slab",
+    "price": 1.0,
+    "box_price": 1763.0,
+    "emerald": 2
+  },
+  {
+    "name": "Iron Door",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Crimson Fungus",
+    "price": 0.8
+  },
+  {
+    "name": "Sculk Vein",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Dropper",
+    "price": 2.0,
+    "box_price": 3491.0
+  },
+  {
+    "name": "Saddle",
+    "price": 10.0
+  },
+  {
+    "name": "Dark Prismarine Stairs",
+    "price": 2.2,
+    "box_price": 3836.6
+  },
+  {
+    "name": "Basalt",
+    "price": 0.6,
+    "box_price": 1071.8
+  },
+  {
+    "name": "Quartz Bricks",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Light Weighted Pressure Plate",
+    "price": 6.0
+  },
+  {
+    "name": "Twisting Vines Plant",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Sculk Catalyst",
+    "price": 100.0
+  },
+  {
+    "name": "Redstone Lamp",
+    "price": 4.0,
+    "box_price": 6947.0
+  },
+  {
+    "name": "Polished Basalt",
+    "price": 0.7,
+    "box_price": 1244.6
+  },
+  {
+    "name": "Quartz Pillar",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Heavy Weighted Pressure Plate",
+    "price": 1.0
+  },
+  {
+    "name": "Warped Roots",
+    "price": 0.5,
+    "box_price": 899.0
+  },
+  {
+    "name": "Sculk Shrieker",
+    "price": 50.0
+  },
+  {
+    "name": "Diamond Horse Armor",
+    "price": 520.0,
+    "box_price": 14075.0
+  },
+  {
+    "name": "Smooth Basalt",
+    "price": 0.8,
+    "box_price": 1417.4
+  },
+  {
+    "name": "Chiseled Quartz Block",
+    "price": 3.2,
+    "box_price": 5564.6
+  },
+  {
+    "name": "Anvil",
+    "price": 15.0,
+    "box_price": 25955.0
+  },
+  {
+    "name": "Warped Fungus",
+    "price": 0.8
+  },
+  {
+    "name": "Leather Horse Armor",
+    "price": 10.0,
+    "box_price": 305.0
+  },
+  {
+    "name": "Obsidian",
+    "price": 0,
+    "emerald": 1,
+    "emerald_only": true
+  },
+  {
+    "name": "Nether Bricks",
+    "price": 0,
+    "emerald": 2,
+    "emerald_only": true
+  },
+  {
+    "name": "Glowstone",
+    "price": 0,
+    "emerald": 2,
+    "emerald_only": true
+  },
+  {
+    "name": "Cauldron",
+    "price": 0,
+    "emerald_cost": 27,
+    "emerald_only": true
+  },
+  {
+    "name": "Brewing Stand",
+    "price": 0,
+    "emerald_cost": 27,
+    "emerald_only": true
+  }
+]
